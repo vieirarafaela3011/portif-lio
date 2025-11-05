@@ -1,0 +1,39 @@
+body {
+     margin: 0;
+    background: linear-gradient(270deg, rgb(241, 135, 197), rgb(243, 97, 187), rgb(226, 52, 142), rgb(231, 7, 152));
+    background-size: 600% 600%;
+    animation: grandientMove 3s ease infinite;
+}
+
+@keyframes grandientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position: 100% 50%;}
+    100% {background-size: 0% 50%;}
+}
+
+h1{ 
+    color:rgb(112, 8, 97);
+    text-align: center;
+}
+
+p{
+     font-size: 18px;
+     text-align: justify;
+}
+
+body{ 
+font-family: 'Times New Roman', Times, serif ;
+color:rgb(67, 1, 54)
+}
+
+h1{
+    text-align: center;
+}
+
+p{ 
+    text-align: center;
+}
+
+li{
+    text-align: center;
+}
